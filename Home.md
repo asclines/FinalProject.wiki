@@ -5,6 +5,7 @@ Welcome to the EVSolver wiki!
 
 ## Lanczos Algorithm #
 [Wikipedia Article](https://en.wikipedia.org/wiki/Lanczos_algorithm)
+[Article that teacher mentioned](http://www.uni-graz.at/~haasegu/Lectures/GPU_CUDA/WS09/CUDAlanczos.pdf)
 
 
 ## QR Algorithm #
