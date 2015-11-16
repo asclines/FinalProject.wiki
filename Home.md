@@ -1,15 +1,5 @@
-Welcome to the EVSolver wiki!
+Welcome to the Final Project wiki!
 
-# Algorithms Used #
+# Sites Used #
 
-
-## Lanczos Algorithm #
-[Wikipedia Article](https://en.wikipedia.org/wiki/Lanczos_algorithm)
-
-[Article that teacher mentioned](http://www.uni-graz.at/~haasegu/Lectures/GPU_CUDA/WS09/CUDAlanczos.pdf)
-
-http://www.comp-phys.org/software/ietl/lanczos.html
-
-
-## QR Algorithm #
-[Wikipedia Article](https://en.wikipedia.org/wiki/QR_algorithm)
+[Triangular Solver](https://en.wikibooks.org/wiki/Algorithm_Implementation/Linear_Algebra/Tridiagonal_matrix_algorithm)
