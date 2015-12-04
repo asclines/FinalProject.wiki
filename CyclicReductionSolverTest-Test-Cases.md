@@ -1,4 +1,13 @@
+# Introduction
+Hello, this page serves to show what data the test cases are using to check the algorithm.
+
+The setup is T * X = D where the algorithm solves for X.
+
+
+# Test Cases
+
 ## GeneralCase2
+
 T
 
     351.345,0,0,0,0,0,0,0,0,0
